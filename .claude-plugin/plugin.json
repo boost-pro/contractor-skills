@@ -1,0 +1,18 @@
+{
+  "name": "boost-contractor-skills",
+  "version": "1.0.0",
+  "description": "Free AI skills for home improvement and home service contractors: itemized estimates from site notes, plain-English scopes, overdue invoice reminders, review replies, and estimate follow-ups.",
+  "author": {
+    "name": "Boost",
+    "url": "https://boostapp.pro"
+  },
+  "homepage": "https://boostapp.pro/skills",
+  "license": "MIT",
+  "skills": [
+    "skills/estimate-builder",
+    "skills/scope-writer",
+    "skills/payment-chaser",
+    "skills/review-responder",
+    "skills/estimate-followup"
+  ]
+}
